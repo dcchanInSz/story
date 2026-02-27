@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "skills": {
+    "mystery-novel-conventions": {
+      "source": "microck/ordinary-claude-skills",
+      "sourceType": "github",
+      "computedHash": "88f3b07d1416188497000189953eabad68d2fb8bb3951fad53e291b77542f160"
+    },
+    "novel-writer-workflow-guide": {
+      "source": "wordflowlab/novel-writer-skills",
+      "sourceType": "github",
+      "computedHash": "e0d5509769e39bf15a366469a697e07c8477cda89c08789900f4dd0ebddaa379"
+    }
+  }
+}
