@@ -1,6 +1,11 @@
 {
   "version": 1,
   "skills": {
+    "chinese-novelist": {
+      "source": "penglonghuang/chinese-novelist-skill",
+      "sourceType": "github",
+      "computedHash": "36ed674822502563fdb5def7efaf9d54c8b4ce2a72f927ebee50259a831663ae"
+    },
     "mystery-novel-conventions": {
       "source": "microck/ordinary-claude-skills",
       "sourceType": "github",
